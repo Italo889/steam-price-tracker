@@ -3084,3 +3084,920 @@ DETAIL:  Key (name)=(can_edit) already exists.
 [2025-08-17T06:17:07.761+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:17:07.761+0000] {dag.py:3089} INFO - Sync 1 DAGs
 [2025-08-17T06:17:07.778+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:17:07.778+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
 [2025-08-17T06:17:07.791+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T06:17:37.991+0000] {processor.py:161} INFO - Started process (PID=3402) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:17:37.992+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:17:37.993+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:17:37.993+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:17:38.009+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:17:38.036+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:17:38.036+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:17:38.055+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:17:38.054+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:17:38.070+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.083 seconds
+[2025-08-17T06:18:08.322+0000] {processor.py:161} INFO - Started process (PID=3417) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:18:08.322+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:18:08.324+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:18:08.324+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:18:08.341+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:18:08.367+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:18:08.366+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:18:08.387+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:18:08.387+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:18:08.403+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.086 seconds
+[2025-08-17T06:18:38.609+0000] {processor.py:161} INFO - Started process (PID=3432) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:18:38.609+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:18:38.611+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:18:38.611+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:18:38.626+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:18:38.649+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:18:38.648+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:18:38.666+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:18:38.666+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:18:38.680+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.076 seconds
+[2025-08-17T06:19:08.948+0000] {processor.py:161} INFO - Started process (PID=3447) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:19:08.949+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:19:08.950+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:19:08.950+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:19:08.965+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:19:08.987+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:19:08.987+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:19:09.006+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:19:09.005+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:19:09.019+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.076 seconds
+[2025-08-17T06:19:39.238+0000] {processor.py:161} INFO - Started process (PID=3462) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:19:39.239+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:19:39.240+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:19:39.240+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:19:39.255+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:19:39.277+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:19:39.277+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:19:39.295+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:19:39.294+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:19:39.307+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T06:20:09.601+0000] {processor.py:161} INFO - Started process (PID=3477) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:20:09.602+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:20:09.603+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:20:09.603+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:20:09.620+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:20:09.648+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:20:09.647+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:20:09.667+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:20:09.667+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:20:09.683+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.087 seconds
+[2025-08-17T06:20:39.886+0000] {processor.py:161} INFO - Started process (PID=3492) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:20:39.887+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:20:39.888+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:20:39.888+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:20:39.903+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:20:39.925+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:20:39.925+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:20:39.943+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:20:39.942+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:20:39.957+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T06:21:10.369+0000] {processor.py:161} INFO - Started process (PID=3507) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:21:10.370+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:21:10.372+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:21:10.371+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:21:10.390+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:21:10.416+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:21:10.416+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:21:10.437+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:21:10.436+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:21:10.452+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.091 seconds
+[2025-08-17T06:21:40.902+0000] {processor.py:161} INFO - Started process (PID=3522) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:21:40.903+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:21:40.904+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:21:40.904+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:21:40.919+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:21:40.943+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:21:40.943+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:21:40.963+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:21:40.963+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:21:40.979+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.082 seconds
+[2025-08-17T06:22:11.396+0000] {processor.py:161} INFO - Started process (PID=3537) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:22:11.397+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:22:11.399+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:22:11.398+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:22:11.415+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:22:11.440+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:22:11.439+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:22:11.459+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:22:11.459+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:22:11.472+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.080 seconds
+[2025-08-17T06:22:41.705+0000] {processor.py:161} INFO - Started process (PID=3552) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:22:41.706+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:22:41.707+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:22:41.707+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:22:41.724+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:22:41.749+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:22:41.748+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:22:41.767+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:22:41.767+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:22:41.781+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.080 seconds
+[2025-08-17T06:23:12.061+0000] {processor.py:161} INFO - Started process (PID=3567) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:23:12.062+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:23:12.063+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:23:12.063+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:23:12.078+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:23:12.102+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:23:12.102+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:23:12.121+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:23:12.121+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:23:12.136+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.080 seconds
+[2025-08-17T06:23:42.335+0000] {processor.py:161} INFO - Started process (PID=3582) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:23:42.336+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:23:42.337+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:23:42.337+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:23:42.352+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:23:42.374+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:23:42.374+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:23:42.393+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:23:42.392+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:23:42.406+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T06:24:12.681+0000] {processor.py:161} INFO - Started process (PID=3597) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:24:12.682+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:24:12.683+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:24:12.683+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:24:12.698+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:24:12.720+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:24:12.719+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:24:12.737+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:24:12.737+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:24:12.750+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T06:24:42.956+0000] {processor.py:161} INFO - Started process (PID=3612) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:24:42.957+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:24:42.959+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:24:42.958+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:24:42.973+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:24:42.995+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:24:42.995+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:24:43.012+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:24:43.012+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:24:43.025+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T06:25:13.318+0000] {processor.py:161} INFO - Started process (PID=3627) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:25:13.319+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:25:13.320+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:25:13.320+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:25:13.337+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:25:13.362+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:25:13.361+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:25:13.380+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:25:13.380+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:25:13.394+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.081 seconds
+[2025-08-17T06:25:43.595+0000] {processor.py:161} INFO - Started process (PID=3642) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:25:43.596+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:25:43.597+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:25:43.597+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:25:43.613+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:25:43.635+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:25:43.635+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:25:43.652+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:25:43.652+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:25:43.666+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T06:26:13.944+0000] {processor.py:161} INFO - Started process (PID=3657) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:26:13.945+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:26:13.946+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:26:13.946+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:26:13.963+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:26:13.985+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:26:13.985+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:26:14.003+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:26:14.002+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:26:14.016+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.077 seconds
+[2025-08-17T06:26:44.228+0000] {processor.py:161} INFO - Started process (PID=3672) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:26:44.229+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:26:44.230+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:26:44.230+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:26:44.246+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:26:44.270+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:26:44.270+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:26:44.290+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:26:44.290+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:26:44.305+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.081 seconds
+[2025-08-17T06:27:14.569+0000] {processor.py:161} INFO - Started process (PID=3687) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:27:14.570+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:27:14.571+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:27:14.571+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:27:14.587+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:27:14.610+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:27:14.610+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:27:14.629+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:27:14.629+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:27:14.644+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.080 seconds
+[2025-08-17T06:27:44.851+0000] {processor.py:161} INFO - Started process (PID=3702) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:27:44.851+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:27:44.853+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:27:44.853+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:27:44.868+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:27:44.892+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:27:44.891+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:27:44.909+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:27:44.909+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:27:44.923+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.077 seconds
+[2025-08-17T06:28:15.199+0000] {processor.py:161} INFO - Started process (PID=3717) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:28:15.199+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:28:15.201+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:28:15.200+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:28:15.216+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:28:15.241+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:28:15.241+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:28:15.259+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:28:15.258+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:28:15.273+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.078 seconds
+[2025-08-17T06:28:45.482+0000] {processor.py:161} INFO - Started process (PID=3732) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:28:45.483+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:28:45.484+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:28:45.484+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:28:45.500+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:28:45.525+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:28:45.524+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:28:45.543+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:28:45.543+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:28:45.557+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.079 seconds
+[2025-08-17T06:29:15.826+0000] {processor.py:161} INFO - Started process (PID=3747) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:29:15.826+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:29:15.828+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:29:15.827+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:29:15.844+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:29:15.866+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:29:15.866+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:29:15.885+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:29:15.885+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:29:15.900+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.079 seconds
+[2025-08-17T06:29:46.117+0000] {processor.py:161} INFO - Started process (PID=3762) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:29:46.118+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:29:46.119+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:29:46.119+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:29:46.135+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:29:46.158+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:29:46.158+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:29:46.177+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:29:46.177+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:29:46.191+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.079 seconds
+[2025-08-17T06:30:16.504+0000] {processor.py:161} INFO - Started process (PID=3777) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:30:16.505+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:30:16.507+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:30:16.506+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:30:16.522+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:30:16.545+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:30:16.545+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:30:16.562+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:30:16.562+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:30:16.576+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.076 seconds
+[2025-08-17T06:30:46.789+0000] {processor.py:161} INFO - Started process (PID=3792) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:30:46.790+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:30:46.791+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:30:46.791+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:30:46.807+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:30:46.831+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:30:46.830+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:30:46.849+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:30:46.849+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:30:46.863+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.079 seconds
+[2025-08-17T06:31:17.135+0000] {processor.py:161} INFO - Started process (PID=3807) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:31:17.136+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:31:17.137+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:31:17.137+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:31:17.155+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:31:17.179+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:31:17.179+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:31:17.197+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:31:17.196+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:31:17.211+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.081 seconds
+[2025-08-17T06:31:47.429+0000] {processor.py:161} INFO - Started process (PID=3822) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:31:47.429+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:31:47.431+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:31:47.431+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:31:47.447+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:31:47.486+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:31:47.486+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:31:47.504+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:31:47.504+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:31:47.519+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.095 seconds
+[2025-08-17T06:32:17.766+0000] {processor.py:161} INFO - Started process (PID=3837) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:32:17.766+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:32:17.768+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:32:17.767+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:32:17.784+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:32:17.808+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:32:17.808+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:32:17.827+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:32:17.827+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:32:17.841+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.080 seconds
+[2025-08-17T06:32:48.065+0000] {processor.py:161} INFO - Started process (PID=3852) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:32:48.066+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:32:48.067+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:32:48.067+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:32:48.083+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:32:48.108+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:32:48.108+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:32:48.126+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:32:48.126+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:32:48.140+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.079 seconds
+[2025-08-17T06:33:18.385+0000] {processor.py:161} INFO - Started process (PID=3867) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:33:18.386+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:33:18.388+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:33:18.387+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:33:18.405+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:33:18.429+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:33:18.429+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:33:18.448+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:33:18.448+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:33:18.463+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.083 seconds
+[2025-08-17T06:33:48.695+0000] {processor.py:161} INFO - Started process (PID=3882) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:33:48.696+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:33:48.698+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:33:48.697+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:33:48.715+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:33:48.743+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:33:48.742+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:33:48.762+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:33:48.762+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:33:48.778+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.089 seconds
+[2025-08-17T06:34:19.051+0000] {processor.py:161} INFO - Started process (PID=3897) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:34:19.052+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:34:19.054+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:34:19.053+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:34:19.069+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:34:19.092+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:34:19.092+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:34:19.112+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:34:19.112+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:34:19.128+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.081 seconds
+[2025-08-17T06:34:49.393+0000] {processor.py:161} INFO - Started process (PID=3912) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:34:49.394+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:34:49.396+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:34:49.396+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:34:49.413+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:34:49.437+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:34:49.436+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:34:49.456+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:34:49.456+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:34:49.471+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.082 seconds
+[2025-08-17T06:35:19.681+0000] {processor.py:161} INFO - Started process (PID=3927) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:35:19.682+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:35:19.683+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:35:19.683+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:35:19.700+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:35:19.725+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:35:19.725+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:35:19.744+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:35:19.744+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:35:19.759+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.082 seconds
+[2025-08-17T06:35:50.019+0000] {processor.py:161} INFO - Started process (PID=3942) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:35:50.020+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:35:50.021+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:35:50.021+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:35:50.037+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:35:50.060+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:35:50.060+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:35:50.079+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:35:50.078+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:35:50.093+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.079 seconds
+[2025-08-17T06:36:20.309+0000] {processor.py:161} INFO - Started process (PID=3957) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:36:20.309+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:36:20.311+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:36:20.311+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:36:20.326+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:36:20.352+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:36:20.352+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:36:20.370+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:36:20.370+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:36:20.384+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.081 seconds
+[2025-08-17T06:36:50.633+0000] {processor.py:161} INFO - Started process (PID=3972) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:36:50.633+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:36:50.635+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:36:50.635+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:36:50.651+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:36:50.674+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:36:50.674+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:36:50.692+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:36:50.691+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:36:50.705+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.077 seconds
+[2025-08-17T06:37:20.929+0000] {processor.py:161} INFO - Started process (PID=3987) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:37:20.930+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:37:20.931+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:37:20.931+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:37:20.947+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:37:20.972+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:37:20.972+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:37:20.993+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:37:20.993+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:37:21.008+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.084 seconds
+[2025-08-17T06:37:51.262+0000] {processor.py:161} INFO - Started process (PID=4002) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:37:51.263+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:37:51.264+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:37:51.264+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:37:51.280+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:37:51.304+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:37:51.304+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:37:51.324+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:37:51.323+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:37:51.338+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.081 seconds
+[2025-08-17T06:38:21.557+0000] {processor.py:161} INFO - Started process (PID=4017) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:38:21.558+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:38:21.559+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:38:21.559+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:38:21.576+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:38:21.600+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:38:21.599+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:38:21.617+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:38:21.617+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:38:21.631+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.078 seconds
+[2025-08-17T06:38:51.901+0000] {processor.py:161} INFO - Started process (PID=4032) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:38:51.902+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:38:51.903+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:38:51.903+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:38:51.919+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:38:51.942+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:38:51.942+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:38:51.960+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:38:51.960+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:38:51.975+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.078 seconds
+[2025-08-17T06:39:22.184+0000] {processor.py:161} INFO - Started process (PID=4047) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:39:22.185+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:39:22.187+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:39:22.187+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:39:22.203+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:39:22.228+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:39:22.228+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:39:22.247+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:39:22.247+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:39:22.262+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.083 seconds
+[2025-08-17T06:39:52.548+0000] {processor.py:161} INFO - Started process (PID=4062) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:39:52.549+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:39:52.551+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:39:52.551+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:39:52.568+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:39:52.592+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:39:52.591+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:39:52.610+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:39:52.609+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:39:52.624+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.082 seconds
+[2025-08-17T06:40:22.846+0000] {processor.py:161} INFO - Started process (PID=4077) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:40:22.847+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:40:22.848+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:40:22.848+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:40:22.865+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:40:22.892+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:40:22.891+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:40:22.912+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:40:22.911+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:40:22.926+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.085 seconds
+[2025-08-17T06:40:53.203+0000] {processor.py:161} INFO - Started process (PID=4092) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:40:53.204+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:40:53.205+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:40:53.205+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:40:53.221+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:40:53.244+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:40:53.244+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:40:53.263+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:40:53.263+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:40:53.276+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.078 seconds
+[2025-08-17T06:41:23.483+0000] {processor.py:161} INFO - Started process (PID=4107) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:41:23.484+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:41:23.486+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:41:23.485+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:41:23.502+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:41:23.526+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:41:23.526+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:41:23.544+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:41:23.544+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:41:23.559+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.081 seconds
+[2025-08-17T06:41:53.821+0000] {processor.py:161} INFO - Started process (PID=4122) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:41:53.822+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:41:53.823+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:41:53.823+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:41:53.838+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:41:53.860+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:41:53.860+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:41:53.877+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:41:53.877+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:41:53.890+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T06:42:24.089+0000] {processor.py:161} INFO - Started process (PID=4137) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:42:24.089+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:42:24.091+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:42:24.090+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:42:24.105+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:42:24.127+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:42:24.127+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:42:24.144+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:42:24.144+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:42:24.157+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T06:42:54.416+0000] {processor.py:161} INFO - Started process (PID=4152) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:42:54.417+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:42:54.418+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:42:54.418+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:42:54.432+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:42:54.454+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:42:54.453+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:42:54.471+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:42:54.470+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:42:54.485+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.072 seconds
+[2025-08-17T06:43:24.687+0000] {processor.py:161} INFO - Started process (PID=4167) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:43:24.688+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:43:24.690+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:43:24.690+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:43:24.705+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:43:24.728+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:43:24.728+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:43:24.748+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:43:24.748+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:43:24.763+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.080 seconds
+[2025-08-17T06:43:55.003+0000] {processor.py:161} INFO - Started process (PID=4182) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:43:55.003+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:43:55.005+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:43:55.005+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:43:55.020+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:43:55.041+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:43:55.041+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:43:55.058+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:43:55.057+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:43:55.071+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T06:44:25.276+0000] {processor.py:161} INFO - Started process (PID=4197) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:44:25.277+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:44:25.278+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:44:25.278+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:44:25.293+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:44:25.315+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:44:25.315+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:44:25.333+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:44:25.333+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:44:25.346+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T06:44:55.626+0000] {processor.py:161} INFO - Started process (PID=4212) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:44:55.627+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:44:55.628+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:44:55.628+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:44:55.643+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:44:55.665+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:44:55.664+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:44:55.684+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:44:55.684+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:44:55.699+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.077 seconds
+[2025-08-17T06:45:25.899+0000] {processor.py:161} INFO - Started process (PID=4227) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:45:25.899+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:45:25.901+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:45:25.900+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:45:25.916+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:45:25.938+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:45:25.938+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:45:25.955+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:45:25.955+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:45:25.969+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T06:45:56.237+0000] {processor.py:161} INFO - Started process (PID=4242) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:45:56.238+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:45:56.239+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:45:56.239+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:45:56.254+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:45:56.275+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:45:56.275+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:45:56.293+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:45:56.292+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:45:56.306+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T06:46:26.502+0000] {processor.py:161} INFO - Started process (PID=4257) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:46:26.503+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:46:26.504+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:46:26.504+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:46:26.519+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:46:26.542+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:46:26.542+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:46:26.559+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:46:26.559+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:46:26.573+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T06:46:56.846+0000] {processor.py:161} INFO - Started process (PID=4272) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:46:56.847+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:46:56.849+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:46:56.849+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:46:56.864+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:46:56.887+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:46:56.887+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:46:56.906+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:46:56.905+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:46:56.919+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.077 seconds
+[2025-08-17T06:47:27.120+0000] {processor.py:161} INFO - Started process (PID=4287) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:47:27.121+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:47:27.123+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:47:27.122+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:47:27.138+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:47:27.160+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:47:27.160+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:47:27.177+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:47:27.177+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:47:27.191+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T06:47:57.460+0000] {processor.py:161} INFO - Started process (PID=4302) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:47:57.460+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:47:57.461+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:47:57.461+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:47:57.476+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:47:57.497+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:47:57.497+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:47:57.514+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:47:57.514+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:47:57.527+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.072 seconds
+[2025-08-17T06:48:27.728+0000] {processor.py:161} INFO - Started process (PID=4317) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:48:27.729+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:48:27.731+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:48:27.730+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:48:27.746+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:48:27.769+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:48:27.769+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:48:27.787+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:48:27.787+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:48:27.802+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.078 seconds
+[2025-08-17T06:48:58.064+0000] {processor.py:161} INFO - Started process (PID=4332) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:48:58.065+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:48:58.066+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:48:58.066+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:48:58.082+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:48:58.103+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:48:58.103+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:48:58.121+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:48:58.120+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:48:58.135+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T06:49:28.333+0000] {processor.py:161} INFO - Started process (PID=4347) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:49:28.333+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:49:28.335+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:49:28.335+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:49:28.350+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:49:28.373+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:49:28.373+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:49:28.392+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:49:28.392+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:49:28.406+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.077 seconds
+[2025-08-17T06:49:58.598+0000] {processor.py:161} INFO - Started process (PID=4362) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:49:58.599+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:49:58.600+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:49:58.600+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:49:58.615+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:49:58.636+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:49:58.636+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:49:58.655+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:49:58.655+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:49:58.668+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T06:50:28.926+0000] {processor.py:161} INFO - Started process (PID=4377) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:50:28.927+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:50:28.928+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:50:28.928+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:50:28.944+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:50:28.974+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:50:28.974+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:50:28.992+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:50:28.992+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:50:29.006+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.085 seconds
+[2025-08-17T06:50:59.208+0000] {processor.py:161} INFO - Started process (PID=4392) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:50:59.209+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:50:59.210+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:50:59.210+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:50:59.228+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:50:59.251+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:50:59.251+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:50:59.271+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:50:59.270+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:50:59.287+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.084 seconds
+[2025-08-17T06:51:29.524+0000] {processor.py:161} INFO - Started process (PID=4407) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:51:29.524+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:51:29.526+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:51:29.525+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:51:29.540+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:51:29.562+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:51:29.562+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:51:29.579+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:51:29.579+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:51:29.592+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T06:51:59.820+0000] {processor.py:161} INFO - Started process (PID=4422) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:51:59.820+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:51:59.822+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:51:59.821+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:51:59.838+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:51:59.860+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:51:59.860+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:51:59.879+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:51:59.879+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:51:59.893+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.078 seconds
+[2025-08-17T06:52:30.110+0000] {processor.py:161} INFO - Started process (PID=4437) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:52:30.111+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:52:30.112+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:52:30.112+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:52:30.128+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:52:30.149+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:52:30.149+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:52:30.167+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:52:30.167+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:52:30.180+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T06:53:00.421+0000] {processor.py:161} INFO - Started process (PID=4452) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:53:00.422+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:53:00.423+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:53:00.423+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:53:00.438+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:53:00.461+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:53:00.460+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:53:00.479+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:53:00.479+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:53:00.495+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.079 seconds
+[2025-08-17T06:53:30.694+0000] {processor.py:161} INFO - Started process (PID=4467) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:53:30.695+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:53:30.696+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:53:30.696+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:53:30.711+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:53:30.734+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:53:30.734+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:53:30.751+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:53:30.751+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:53:30.764+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T06:54:01.014+0000] {processor.py:161} INFO - Started process (PID=4482) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:54:01.014+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:54:01.016+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:54:01.016+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:54:01.032+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:54:01.057+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:54:01.057+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:54:01.076+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:54:01.076+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:54:01.092+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.082 seconds
+[2025-08-17T06:54:31.293+0000] {processor.py:161} INFO - Started process (PID=4497) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:54:31.294+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:54:31.295+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:54:31.295+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:54:31.310+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:54:31.332+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:54:31.332+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:54:31.350+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:54:31.350+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:54:31.363+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T06:55:01.608+0000] {processor.py:161} INFO - Started process (PID=4512) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:55:01.609+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:55:01.611+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:55:01.611+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:55:01.626+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:55:01.651+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:55:01.651+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:55:01.671+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:55:01.670+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:55:01.685+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.081 seconds
+[2025-08-17T06:55:31.918+0000] {processor.py:161} INFO - Started process (PID=4527) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:55:31.918+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:55:31.920+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:55:31.920+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:55:31.935+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:55:31.958+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:55:31.957+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:55:31.976+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:55:31.976+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:55:31.991+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.077 seconds
+[2025-08-17T06:56:02.213+0000] {processor.py:161} INFO - Started process (PID=4542) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:56:02.214+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:56:02.215+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:56:02.215+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:56:02.231+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:56:02.255+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:56:02.255+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:56:02.274+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:56:02.274+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:56:02.289+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.081 seconds
+[2025-08-17T06:56:32.524+0000] {processor.py:161} INFO - Started process (PID=4557) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:56:32.525+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:56:32.526+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:56:32.526+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:56:32.541+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:56:32.563+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:56:32.563+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:56:32.582+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:56:32.582+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:56:32.596+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.076 seconds
+[2025-08-17T06:57:02.835+0000] {processor.py:161} INFO - Started process (PID=4572) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:57:02.836+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:57:02.838+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:57:02.838+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:57:02.860+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:57:02.886+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:57:02.885+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:57:02.907+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:57:02.907+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:57:02.924+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.094 seconds
+[2025-08-17T06:57:33.159+0000] {processor.py:161} INFO - Started process (PID=4587) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:57:33.160+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:57:33.161+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:57:33.161+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:57:33.177+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:57:33.198+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:57:33.198+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:57:33.216+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:57:33.215+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:57:33.229+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T06:58:03.483+0000] {processor.py:161} INFO - Started process (PID=4602) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:58:03.484+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:58:03.486+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:58:03.485+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:58:03.502+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:58:03.525+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:58:03.525+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:58:03.543+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:58:03.543+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:58:03.557+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.078 seconds
+[2025-08-17T06:58:33.757+0000] {processor.py:161} INFO - Started process (PID=4617) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:58:33.758+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:58:33.759+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:58:33.759+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:58:33.774+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:58:33.796+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:58:33.796+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:58:33.813+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:58:33.813+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:58:33.826+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T06:59:04.088+0000] {processor.py:161} INFO - Started process (PID=4632) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:59:04.089+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:59:04.090+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:59:04.090+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:59:04.107+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:59:04.131+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:59:04.131+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:59:04.150+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:59:04.150+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:59:04.165+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.082 seconds
+[2025-08-17T06:59:34.363+0000] {processor.py:161} INFO - Started process (PID=4647) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:59:34.363+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T06:59:34.365+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:59:34.364+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:59:34.379+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T06:59:34.401+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:59:34.401+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T06:59:34.418+0000] {logging_mixin.py:188} INFO - [2025-08-17T06:59:34.418+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T06:59:34.432+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:00:04.690+0000] {processor.py:161} INFO - Started process (PID=4662) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:00:04.691+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:00:04.692+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:00:04.692+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:00:04.708+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:00:04.731+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:00:04.731+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:00:04.748+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:00:04.748+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:00:04.761+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T07:00:35.002+0000] {processor.py:161} INFO - Started process (PID=4677) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:00:35.003+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:00:35.004+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:00:35.004+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:00:35.019+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:00:35.042+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:00:35.042+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:00:35.060+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:00:35.060+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:00:35.072+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T07:01:05.284+0000] {processor.py:161} INFO - Started process (PID=4692) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:01:05.285+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:01:05.286+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:01:05.286+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:01:05.302+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:01:05.326+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:01:05.326+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:01:05.344+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:01:05.343+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:01:05.356+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.077 seconds
+[2025-08-17T07:01:35.591+0000] {processor.py:161} INFO - Started process (PID=4707) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:01:35.592+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:01:35.593+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:01:35.593+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:01:35.609+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:01:35.631+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:01:35.631+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:01:35.648+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:01:35.648+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:01:35.661+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:02:05.879+0000] {processor.py:161} INFO - Started process (PID=4722) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:02:05.880+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:02:05.881+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:02:05.881+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:02:05.896+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:02:05.919+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:02:05.918+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:02:05.935+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:02:05.935+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:02:05.949+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:02:36.190+0000] {processor.py:161} INFO - Started process (PID=4737) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:02:36.190+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:02:36.192+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:02:36.192+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:02:36.208+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:02:36.229+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:02:36.229+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:02:36.247+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:02:36.247+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:02:36.260+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T07:03:06.476+0000] {processor.py:161} INFO - Started process (PID=4752) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:03:06.477+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:03:06.479+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:03:06.478+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:03:06.494+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:03:06.516+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:03:06.516+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:03:06.533+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:03:06.533+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:03:06.546+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:03:36.782+0000] {processor.py:161} INFO - Started process (PID=4767) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:03:36.783+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:03:36.784+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:03:36.784+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:03:36.800+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:03:36.823+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:03:36.823+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:03:36.840+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:03:36.840+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:03:36.853+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T07:04:07.057+0000] {processor.py:161} INFO - Started process (PID=4782) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:04:07.058+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:04:07.059+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:04:07.059+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:04:07.074+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:04:07.096+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:04:07.095+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:04:07.113+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:04:07.113+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:04:07.128+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T07:04:37.366+0000] {processor.py:161} INFO - Started process (PID=4797) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:04:37.367+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:04:37.368+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:04:37.368+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:04:37.384+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:04:37.405+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:04:37.405+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:04:37.423+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:04:37.423+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:04:37.436+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:05:07.692+0000] {processor.py:161} INFO - Started process (PID=4812) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:05:07.693+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:05:07.695+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:05:07.694+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:05:07.710+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:05:07.731+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:05:07.731+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:05:07.749+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:05:07.748+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:05:07.763+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:05:37.962+0000] {processor.py:161} INFO - Started process (PID=4827) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:05:37.962+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:05:37.964+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:05:37.964+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:05:37.979+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:05:38.000+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:05:38.000+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:05:38.018+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:05:38.018+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:05:38.031+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:06:08.292+0000] {processor.py:161} INFO - Started process (PID=4842) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:06:08.292+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:06:08.294+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:06:08.294+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:06:08.309+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:06:08.330+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:06:08.330+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:06:08.348+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:06:08.347+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:06:08.361+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T07:06:38.568+0000] {processor.py:161} INFO - Started process (PID=4857) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:06:38.569+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:06:38.570+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:06:38.570+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:06:38.586+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:06:38.609+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:06:38.609+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:06:38.626+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:06:38.626+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:06:38.639+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T07:07:08.905+0000] {processor.py:161} INFO - Started process (PID=4872) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:07:08.905+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:07:08.907+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:07:08.906+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:07:08.921+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:07:08.944+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:07:08.944+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:07:08.962+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:07:08.962+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:07:08.975+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T07:07:39.176+0000] {processor.py:161} INFO - Started process (PID=4887) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:07:39.177+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:07:39.178+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:07:39.178+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:07:39.194+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:07:39.219+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:07:39.219+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:07:39.238+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:07:39.238+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:07:39.252+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.080 seconds
+[2025-08-17T07:08:09.490+0000] {processor.py:161} INFO - Started process (PID=4902) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:08:09.491+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:08:09.493+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:08:09.492+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:08:09.508+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:08:09.529+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:08:09.529+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:08:09.546+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:08:09.546+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:08:09.560+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:08:39.773+0000] {processor.py:161} INFO - Started process (PID=4917) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:08:39.774+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:08:39.775+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:08:39.775+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:08:39.790+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:08:39.812+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:08:39.812+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:08:39.830+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:08:39.830+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:08:39.843+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T07:09:10.103+0000] {processor.py:161} INFO - Started process (PID=4932) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:09:10.104+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:09:10.105+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:09:10.105+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:09:10.120+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:09:10.142+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:09:10.142+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:09:10.159+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:09:10.159+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:09:10.174+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T07:09:40.372+0000] {processor.py:161} INFO - Started process (PID=4947) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:09:40.373+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:09:40.374+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:09:40.374+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:09:40.389+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:09:40.411+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:09:40.411+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:09:40.429+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:09:40.429+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:09:40.442+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:10:10.630+0000] {processor.py:161} INFO - Started process (PID=4962) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:10:10.630+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:10:10.632+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:10:10.632+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:10:10.647+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:10:10.669+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:10:10.668+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:10:10.686+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:10:10.686+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:10:10.699+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:10:40.963+0000] {processor.py:161} INFO - Started process (PID=4977) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:10:40.963+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:10:40.965+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:10:40.965+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:10:40.980+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:10:41.000+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:10:41.000+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:10:41.017+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:10:41.017+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:10:41.031+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.072 seconds
+[2025-08-17T07:11:11.231+0000] {processor.py:161} INFO - Started process (PID=4992) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:11:11.231+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:11:11.233+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:11:11.233+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:11:11.249+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:11:11.272+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:11:11.272+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:11:11.290+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:11:11.290+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:11:11.303+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.077 seconds
+[2025-08-17T07:11:41.555+0000] {processor.py:161} INFO - Started process (PID=5007) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:11:41.556+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:11:41.558+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:11:41.557+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:11:41.572+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:11:41.596+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:11:41.595+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:11:41.615+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:11:41.615+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:11:41.629+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.078 seconds
+[2025-08-17T07:12:11.824+0000] {processor.py:161} INFO - Started process (PID=5022) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:12:11.824+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:12:11.826+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:12:11.826+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:12:11.841+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:12:11.863+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:12:11.863+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:12:11.880+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:12:11.879+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:12:11.892+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T07:12:42.138+0000] {processor.py:161} INFO - Started process (PID=5037) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:12:42.139+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:12:42.140+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:12:42.140+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:12:42.155+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:12:42.178+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:12:42.178+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:12:42.195+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:12:42.195+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:12:42.209+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.076 seconds
+[2025-08-17T07:13:12.415+0000] {processor.py:161} INFO - Started process (PID=5052) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:13:12.415+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:13:12.417+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:13:12.416+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:13:12.432+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:13:12.455+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:13:12.454+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:13:12.472+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:13:12.471+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:13:12.485+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T07:13:42.746+0000] {processor.py:161} INFO - Started process (PID=5067) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:13:42.747+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:13:42.748+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:13:42.748+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:13:42.763+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:13:42.784+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:13:42.784+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:13:42.801+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:13:42.801+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:13:42.815+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T07:14:13.015+0000] {processor.py:161} INFO - Started process (PID=5082) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:14:13.015+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:14:13.017+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:14:13.017+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:14:13.033+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:14:13.056+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:14:13.056+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:14:13.074+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:14:13.074+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:14:13.088+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.078 seconds
+[2025-08-17T07:14:43.355+0000] {processor.py:161} INFO - Started process (PID=5097) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:14:43.356+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:14:43.357+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:14:43.357+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:14:43.372+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:14:43.394+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:14:43.394+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:14:43.412+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:14:43.412+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:14:43.426+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.075 seconds
+[2025-08-17T07:15:13.656+0000] {processor.py:161} INFO - Started process (PID=5112) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:15:13.656+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:15:13.658+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:15:13.658+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:15:13.673+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:15:13.696+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:15:13.696+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:15:13.713+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:15:13.712+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:15:13.725+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:15:43.953+0000] {processor.py:161} INFO - Started process (PID=5127) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:15:43.953+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:15:43.955+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:15:43.955+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:15:43.970+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:15:43.991+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:15:43.991+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:15:44.008+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:15:44.008+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:15:44.021+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.072 seconds
+[2025-08-17T07:16:14.233+0000] {processor.py:161} INFO - Started process (PID=5142) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:16:14.234+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:16:14.235+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:16:14.235+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:16:14.253+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:16:14.277+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:16:14.277+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:16:14.295+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:16:14.295+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:16:14.310+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.082 seconds
+[2025-08-17T07:16:44.537+0000] {processor.py:161} INFO - Started process (PID=5157) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:16:44.538+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:16:44.540+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:16:44.539+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:16:44.555+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:16:44.580+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:16:44.580+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:16:44.598+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:16:44.598+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:16:44.612+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.079 seconds
+[2025-08-17T07:17:14.839+0000] {processor.py:161} INFO - Started process (PID=5172) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:17:14.840+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:17:14.842+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:17:14.841+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:17:14.857+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:17:14.878+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:17:14.878+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:17:14.898+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:17:14.898+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:17:14.912+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.077 seconds
+[2025-08-17T07:17:45.124+0000] {processor.py:161} INFO - Started process (PID=5187) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:17:45.124+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:17:45.126+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:17:45.125+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:17:45.141+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:17:45.163+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:17:45.163+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:17:45.180+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:17:45.180+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:17:45.193+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:18:15.433+0000] {processor.py:161} INFO - Started process (PID=5202) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:18:15.434+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:18:15.436+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:18:15.435+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:18:15.451+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:18:15.472+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:18:15.472+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:18:15.489+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:18:15.489+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:18:15.502+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T07:18:45.721+0000] {processor.py:161} INFO - Started process (PID=5217) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:18:45.722+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:18:45.723+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:18:45.723+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:18:45.738+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:18:45.760+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:18:45.760+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:18:45.777+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:18:45.777+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:18:45.790+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T07:19:16.030+0000] {processor.py:161} INFO - Started process (PID=5232) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:19:16.030+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:19:16.032+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:19:16.032+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:19:16.047+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:19:16.068+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:19:16.068+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:19:16.085+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:19:16.085+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:19:16.099+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:19:46.303+0000] {processor.py:161} INFO - Started process (PID=5247) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:19:46.304+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:19:46.306+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:19:46.305+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:19:46.321+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:19:46.344+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:19:46.344+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:19:46.362+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:19:46.362+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:19:46.377+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.078 seconds
+[2025-08-17T07:20:16.618+0000] {processor.py:161} INFO - Started process (PID=5262) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:20:16.619+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:20:16.620+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:20:16.620+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:20:16.635+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:20:16.660+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:20:16.660+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:20:16.677+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:20:16.677+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:20:16.690+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.077 seconds
+[2025-08-17T07:20:46.940+0000] {processor.py:161} INFO - Started process (PID=5277) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:20:46.941+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:20:46.942+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:20:46.942+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:20:46.957+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:20:46.980+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:20:46.979+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:20:46.996+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:20:46.996+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:20:47.009+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.074 seconds
+[2025-08-17T07:21:17.212+0000] {processor.py:161} INFO - Started process (PID=5292) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:21:17.213+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:21:17.215+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:21:17.214+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:21:17.230+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:21:17.251+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:21:17.251+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:21:17.268+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:21:17.268+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:21:17.281+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.073 seconds
+[2025-08-17T07:21:47.536+0000] {processor.py:161} INFO - Started process (PID=5307) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:21:47.537+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:21:47.538+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:21:47.538+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:21:47.557+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:21:47.585+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:21:47.584+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:21:47.604+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:21:47.603+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:21:47.618+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.086 seconds
+[2025-08-17T07:22:17.859+0000] {processor.py:161} INFO - Started process (PID=5322) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:22:17.861+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:22:17.864+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:22:17.863+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:22:17.887+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:22:17.934+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:22:17.934+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:22:17.965+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:22:17.965+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:22:17.991+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.140 seconds
+[2025-08-17T07:22:48.207+0000] {processor.py:161} INFO - Started process (PID=5337) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:22:48.207+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:22:48.209+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:22:48.209+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:22:48.226+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:22:48.252+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:22:48.252+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:22:48.270+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:22:48.270+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:22:48.285+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.082 seconds
+[2025-08-17T07:23:18.560+0000] {processor.py:161} INFO - Started process (PID=5352) to work on /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:23:18.560+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_fetch_steam_data.py for tasks to queue
+[2025-08-17T07:23:18.562+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:23:18.562+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:23:18.577+0000] {processor.py:840} INFO - DAG(s) 'dag_fetch_steam_data' retrieved from /opt/airflow/dags/dag_fetch_steam_data.py
+[2025-08-17T07:23:18.599+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:23:18.599+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-08-17T07:23:18.618+0000] {logging_mixin.py:188} INFO - [2025-08-17T07:23:18.618+0000] {dag.py:3947} INFO - Setting next_dagrun for dag_fetch_steam_data to 2025-08-17 00:00:00+00:00, run_after=2025-08-18 00:00:00+00:00
+[2025-08-17T07:23:18.638+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_fetch_steam_data.py took 0.082 seconds
