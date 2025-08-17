@@ -1,7 +1,6 @@
 services:
   postgres:
     image: postgres:15
-    restart: always
     environment:
       POSTGRES_USER: ${POSTGRES_USER}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
@@ -10,56 +9,65 @@ services:
       - "5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      retries: 10
 
   airflow-webserver:
     image: apache/airflow:2.9.3
-    restart: always
     depends_on:
-      - postgres
+      postgres:
+        condition: service_healthy
     environment:
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
-      AIRFLOW__CORE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
-      AIRFLOW__WEBSERVER__SECRET_KEY: ${AIRFLOW_WEBSERVER_SECRET_KEY}
-      AIRFLOW__CORE__FERNET_KEY: ${AIRFLOW_FERNET_KEY}
-      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+      AIRFLOW__WEBSERVER__SECRET_KEY: ${AIRFLOW__WEBSERVER__SECRET_KEY}
+      AIRFLOW__CORE__ENABLE_XCOM_PICKLING: "false"
       STEAM_API_KEY: ${STEAM_API_KEY}
+      CHEAPSHARK_KEY: ${CHEAPSHARK_KEY}
+      DB_USER: ${POSTGRES_USER}
+      DB_PASSWORD: ${POSTGRES_PASSWORD}
+      DB_HOST: postgres
+      DB_NAME: ${POSTGRES_DB}
     volumes:
       - ./dags:/opt/airflow/dags
       - ./services:/opt/airflow/services
       - ./dbt:/opt/airflow/dbt
-      - ./logs/airflow:/opt/airflow/logs
+      - ./plugins:/opt/airflow/plugins
     ports:
       - "8080:8080"
-    command: >
-      bash -c "
-      airflow db init &&
-      airflow users create --username admin --password admin --firstname Airflow --lastname Admin --role Admin --email admin@example.com || true &&
-      airflow webserver"
+    command: webserver
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8080/health || exit 1"]
+      interval: 10s
+      retries: 10
 
   airflow-scheduler:
     image: apache/airflow:2.9.3
-    restart: always
     depends_on:
       - postgres
-      - airflow-webserver
     environment:
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
-      AIRFLOW__CORE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
-      AIRFLOW__WEBSERVER__SECRET_KEY: ${AIRFLOW_WEBSERVER_SECRET_KEY}
-      AIRFLOW__CORE__FERNET_KEY: ${AIRFLOW_FERNET_KEY}
-      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+      DB_USER: ${POSTGRES_USER}
+      DB_PASSWORD: ${POSTGRES_PASSWORD}
+      DB_HOST: postgres
+      DB_NAME: ${POSTGRES_DB}
       STEAM_API_KEY: ${STEAM_API_KEY}
+      CHEAPSHARK_KEY: ${CHEAPSHARK_KEY}
     volumes:
       - ./dags:/opt/airflow/dags
       - ./services:/opt/airflow/services
       - ./dbt:/opt/airflow/dbt
-      - ./logs/airflow:/opt/airflow/logs
-    command: airflow scheduler
+      - ./plugins:/opt/airflow/plugins
+    command: scheduler
 
   dbt:
     image: ghcr.io/dbt-labs/dbt-postgres:1.8.1
     depends_on:
-      - postgres
+      postgres:
+        condition: service_healthy
     working_dir: /usr/app
     volumes:
       - ./dbt:/usr/app
@@ -70,7 +78,6 @@ services:
     build:
       context: ./streamlit
       dockerfile: Dockerfile
-    restart: always
     depends_on:
       - postgres
     environment:
